@@ -44,11 +44,12 @@ SQL and NoSQL Databases
 
 Development
 
-<img src="https://skillicons.dev/icons?i=python,anaconda,java,c,js,ts,react,nodejs,octave,html,css,regex&perline=5&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=python,anaconda,java,c&theme=dark" alt="Python, Anaconda, Java, C"/><br/>
+<img src="https://skillicons.dev/icons?i=js,react,bash&theme=dark" alt="JavaScript, React, Bash"/>&nbsp;&nbsp;<img src="./icons/sql.svg" width="48" height="48" alt="Structured Query Language (SQL)"/>
 
 Backend & Infrastructure
 
-<img src="https://skillicons.dev/icons?i=express,postgres,mysql,mongodb,git,github,vscode&perline=5&theme=dark"/>
+<img src="https://cdn.simpleicons.org/mariadb/2799B6" width="48" height="48" alt="MariaDB"/>&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=github,vscode&theme=dark" alt="GitHub, Visual Studio Code"/>
 
 </div>
 
