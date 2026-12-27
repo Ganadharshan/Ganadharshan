@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <title>Structured Query Language (SQL)</title>
+  <rect width="48" height="48" rx="10" fill="#242938"/>
+  <path fill="#1678b5" d="M8 12h32v24a16 6 0 0 1-32 0Z"/>
+  <ellipse cx="24" cy="12" rx="16" ry="6" fill="#69d3ff"/>
+  <path d="M8 33c0 8 32 8 32 0" fill="none" stroke="#69d3ff" stroke-width="1.5"/>
+  <text x="24" y="31" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="white">SQL</text>
+</svg>
